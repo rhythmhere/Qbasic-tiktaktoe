@@ -108,3 +108,7 @@ PRINT "Tied game.", , ,
 PRINT
 PRINT "You both LOST!", , ,
 END
+//demo server
+//if __namee__ == "__main__"
+   // import whateveryouwant
+    //whateveryouwant.run("hello.py")
